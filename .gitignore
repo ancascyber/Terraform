@@ -1,0 +1,31 @@
+# Terraform state — contains resource details and can contain secrets. Never commit.
+*.tfstate
+*.tfstate.*
+
+# Terraform working directory — provider binaries, module cache
+.terraform/
+
+# Dependency lock file is OK to commit; leaving it tracked is the convention.
+# (No entry for .terraform.lock.hcl on purpose.)
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Variable files that may contain secrets or environment-specific values
+*.tfvars
+*.tfvars.json
+
+# Plan output files
+*.tfplan
+*.plan
+
+# Override files (used for local experimentation)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI config
+.terraformrc
+terraform.rc
